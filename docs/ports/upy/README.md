@@ -22,12 +22,12 @@ cd ports/unix
 ```
 #### Build micropython with C modules
 ```
-make USER_C_MODULES=~/micro-aprs/upy/c_modules
+make USER_C_MODULES=~/dev/micro-aprs/upy/c_modules
 ```
 #### If using bash, link the micropython executable into your home/bin folder.
 ```
 mkdir ~/bin
-ln -sf ~/micropython/ports/unix/build-standard/micropython ~/bin/.
+ln -sf ~/dev/micropython/ports/unix/build-standard/micropython ~/bin/.
 ```
 
 ## 🗜️ Examples

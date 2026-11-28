@@ -23,13 +23,12 @@ cd ports/unix
 #### Build micropython with C modules
 The `APRS` variant (`micro-aprs/upy/variants/APRS`) adds the C modules itself, so `USER_C_MODULES` isn't needed (and is rejected). Link it into the port once, then build:
 ```
-ln -sfn ~/micro-aprs/upy/variants/APRS variants/APRS
-make VARIANT=APRS
+make USER_C_MODULES=~/dev/micro-aprs/upy/c_modules
 ```
 #### If using bash, link the micropython executable into your home/bin folder.
 ```
 mkdir ~/bin
-ln -sf ~/micropython/ports/unix/build-APRS/micropython ~/bin/.
+ln -sf ~/dev/micropython/ports/unix/build-standard/micropython ~/bin/.
 ```
 
 ## 🗜️ Examples

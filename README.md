@@ -71,5 +71,3 @@ Applications using ```aprs_mod.py``` and ```aprs_demod.py```.
 
 ## License
 GNU General Public License v3.0
-
-
